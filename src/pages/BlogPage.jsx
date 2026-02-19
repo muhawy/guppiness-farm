@@ -11,7 +11,7 @@ function BlogPage({
   const t = blogPageContent[language]
 
   return (
-    <main className="relative min-h-screen overflow-hidden bg-slate-950 pb-28 text-slate-100 md:pb-0">
+    <main className="relative min-h-screen overflow-hidden bg-slate-950 pb-28 text-slate-100 md:pb-0 md:pt-18">
       <div className="hero-glow pointer-events-none absolute inset-0" />
       <BlogHeader
         language={language}
@@ -49,7 +49,7 @@ function BlogPage({
                 <h2 className="mt-2 text-2xl text-cyan-100">{localized.title}</h2>
                 <p className="mt-2 text-sm leading-relaxed text-slate-300">{localized.excerpt}</p>
                 <button
-                  className="mt-4 rounded-full bg-cyan-400 px-4 py-2 text-xs font-semibold text-slate-950 transition hover:bg-cyan-300"
+                  className="mt-4 rounded-full bg-cyan-400 px-4 py-2 text-xs font-semibold text-slate-950 transition hover:bg-cyan-300 cursor-pointer"
                   onClick={() => onNavigate(`/blog/${post.slug}`)}
                   type="button"
                 >

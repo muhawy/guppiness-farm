@@ -41,8 +41,9 @@ function HomePage({ language, setLanguage, randomImages, onNavigate }) {
 
       <header className="fixed inset-x-0 bottom-3 z-20 mx-auto w-[min(94%,72rem)] reveal rounded-3xl border border-cyan-400/40 bg-slate-900/85 px-3 py-3 shadow-sm backdrop-blur md:fixed md:top-3 md:bottom-auto md:left-1/2 md:-translate-x-1/2 md:inset-x-auto md:rounded-full md:px-6 md:py-2">
         <nav className="flex items-center justify-center md:justify-between">
-          <a href="/" className="hidden text-sm tracking-[0.16em] text-cyan-300 md:block">
-            GUPPINESS FARM
+          <a href="/" className="hidden items-center gap-2 text-xl tracking-[0.16em] text-cyan-300 md:flex">
+            <img src="/logo.png" alt="Guppiness Farm logo" className="h-9 w-9 rounded-full object-cover" />
+            <span>Guppiness Fish Farm</span>
           </a>
           <div className="flex w-full items-center justify-between gap-1 text-xs font-semibold text-slate-300 md:w-auto md:gap-4 md:text-sm">
             <LanguageSwitch language={language} setLanguage={setLanguage} />
@@ -59,7 +60,7 @@ function HomePage({ language, setLanguage, randomImages, onNavigate }) {
               <span className="hidden md:inline">{t.navContact}</span>
             </a>
             <button
-              className={navItemClass(false)}
+              className={`${navItemClass(false)} cursor-pointer`}
               onClick={() => onNavigate('/blog')}
               type="button"
               aria-label={t.navBlog}

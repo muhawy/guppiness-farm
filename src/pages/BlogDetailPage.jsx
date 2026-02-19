@@ -13,7 +13,7 @@ function BlogDetailPage({
 
   if (!post) {
     return (
-      <main className="min-h-screen bg-slate-950 px-5 py-8 pb-28 text-slate-100 md:px-10 md:pb-8">
+      <main className="min-h-screen bg-slate-950 px-5 py-8 pb-28 text-slate-100 md:px-10 md:pb-8 md:pt-18">
         <BlogHeader
           language={language}
           setLanguage={setLanguage}
@@ -37,7 +37,7 @@ function BlogDetailPage({
   const localized = post[language]
 
   return (
-    <main className="relative min-h-screen overflow-hidden bg-slate-950 pb-28 text-slate-100 md:pb-0">
+    <main className="relative min-h-screen overflow-hidden bg-slate-950 pb-28 text-slate-100 md:pb-0 md:pt-18">
       <div className="hero-glow pointer-events-none absolute inset-0" />
       <BlogHeader
         language={language}

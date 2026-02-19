@@ -8,18 +8,19 @@ function BlogHeader({ language, setLanguage, onNavigate, backHome }) {
       <nav className="flex items-center justify-center md:justify-between">
         <a
           href="/"
-          className="hidden text-sm tracking-[0.16em] text-cyan-300 md:block"
+          className="hidden items-center gap-2 text-xl tracking-[0.16em] text-cyan-300 md:flex"
           onClick={(e) => {
             e.preventDefault()
             onNavigate('/')
           }}
         >
-          GUPPINESS FARM
+          <img src="/logo.png" alt="Guppiness Farm logo" className="h-9 w-9 rounded-full object-cover" />
+          <span>Guppiness Fish Farm</span>
         </a>
         <div className="flex w-full items-center justify-between text-xs font-semibold text-slate-300 md:w-auto md:gap-2 md:text-sm">
           <LanguageSwitch language={language} setLanguage={setLanguage} />
           <button
-            className="rounded-full border border-cyan-400/30 bg-slate-900 p-2.5 transition hover:bg-cyan-500/20 md:px-3 md:py-2"
+            className="rounded-full border border-cyan-400/30 bg-slate-900 p-2.5 transition hover:bg-cyan-500/20 md:px-3 md:py-2 cursor-pointer"
             onClick={() => onNavigate('/')}
             type="button"
             aria-label={backHome}
