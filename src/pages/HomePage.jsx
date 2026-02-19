@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react'
 import { FiBookOpen, FiGrid, FiList, FiPhone } from 'react-icons/fi'
-import { SiInstagram, SiShopee, SiTiktok } from 'react-icons/si'
+import { SiInstagram, SiTiktok, SiWhatsapp } from 'react-icons/si'
 import homeContent from '../content/home-content.json'
 import LanguageSwitch from '../components/LanguageSwitch'
 
 function HomePage({ language, setLanguage, randomImages, onNavigate }) {
   const t = homeContent[language]
-  const stats = ['15K+', '98%', '24hr', '60+']
+  const stats = ['100+', '98%', '24hr', '5+']
   const [activeSection, setActiveSection] = useState('features')
 
   useEffect(() => {
@@ -39,7 +39,7 @@ function HomePage({ language, setLanguage, randomImages, onNavigate }) {
     <main className="relative min-h-screen overflow-hidden bg-slate-950 pb-28 text-slate-100 md:pb-0">
       <div className="hero-glow pointer-events-none absolute inset-0" />
 
-      <header className="fixed inset-x-0 bottom-3 z-20 mx-auto w-[min(94%,72rem)] reveal rounded-3xl border border-cyan-400/40 bg-slate-900/85 px-3 py-3 shadow-sm backdrop-blur md:sticky md:top-3 md:bottom-auto md:inset-x-auto md:mt-4 md:rounded-full md:px-6 md:py-2">
+      <header className="fixed inset-x-0 bottom-3 z-20 mx-auto w-[min(94%,72rem)] reveal rounded-3xl border border-cyan-400/40 bg-slate-900/85 px-3 py-3 shadow-sm backdrop-blur md:fixed md:top-3 md:bottom-auto md:left-1/2 md:-translate-x-1/2 md:inset-x-auto md:rounded-full md:px-6 md:py-2">
         <nav className="flex items-center justify-center md:justify-between">
           <a href="/" className="hidden text-sm tracking-[0.16em] text-cyan-300 md:block">
             GUPPINESS FARM
@@ -181,16 +181,29 @@ function HomePage({ language, setLanguage, randomImages, onNavigate }) {
           </p>
           <div className="mt-6 grid gap-3 text-sm md:grid-cols-3">
             <a className="rounded-2xl border border-emerald-100 bg-emerald-500/20 p-4" href="mailto:hello@guppiness.farm">
-              hello@guppiness.farm
+              guppiness.farm@gmail.com
             </a>
-            <a className="rounded-2xl border border-cyan-400/20 bg-slate-900/70 p-4" href="tel:+620000000000">
-              +62 000 0000 0000
+            <a
+              className="rounded-2xl border border-cyan-400/20 bg-slate-900/70 p-4"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Phone: +62 851 7444 2709
             </a>
             <p className="rounded-2xl border border-amber-100 bg-amber-500/20 p-4">{t.workingHours}</p>
           </div>
           <div className="mt-4 flex items-center gap-3">
             <a
-              href="https://instagram.com"
+              href="https://wa.me/6285174442709"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="WhatsApp"
+              className="rounded-full border border-cyan-400/30 bg-slate-900 p-3 text-emerald-300 transition hover:bg-cyan-500/20"
+            >
+              <SiWhatsapp className="size-5" />
+            </a>
+            <a
+              href="https://www.instagram.com/guppiness.id?igsh=MTBzczRjcnIxam1idg=="
               target="_blank"
               rel="noreferrer"
               aria-label="Instagram"
@@ -199,7 +212,7 @@ function HomePage({ language, setLanguage, randomImages, onNavigate }) {
               <SiInstagram className="size-5" />
             </a>
             <a
-              href="https://tiktok.com"
+              href="https://www.tiktok.com/@guppiness.id?_r=1&_t=ZS-942de3tpEiy"
               target="_blank"
               rel="noreferrer"
               aria-label="TikTok"
@@ -207,7 +220,7 @@ function HomePage({ language, setLanguage, randomImages, onNavigate }) {
             >
               <SiTiktok className="size-5" />
             </a>
-            <a
+            {/* <a
               href="https://shopee.co.id"
               target="_blank"
               rel="noreferrer"
@@ -215,7 +228,7 @@ function HomePage({ language, setLanguage, randomImages, onNavigate }) {
               className="rounded-full border border-cyan-400/30 bg-slate-900 p-3 text-orange-300 transition hover:bg-cyan-500/20"
             >
               <SiShopee className="size-5" />
-            </a>
+            </a> */}
           </div>
         </div>
       </section>
