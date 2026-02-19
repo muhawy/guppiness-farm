@@ -1,0 +1,102 @@
+{
+  "pageContent": {
+    "id": {
+      "title": "Blog Guppiness Farm 🐟✨",
+      "subtitle": "Cerita seru dari farm, tips biar guppy makin cakep, dan update strain terbaru langsung dari kolam kami.",
+      "backHome": "Balik ke Beranda",
+      "readMore": "Baca Yuk",
+      "featuredLabel": "Artikel Pilihan",
+      "backToBlog": "Balik ke Blog",
+      "notFound": "Wah, artikelnya nggak ketemu 😅"
+    },
+    "en": {
+      "title": "Guppiness Farm Blog 🐟✨",
+      "subtitle": "Fun farm stories, easy care tips, and the latest guppy strain updates straight from us.",
+      "backHome": "Back Home",
+      "readMore": "Read It",
+      "featuredLabel": "Top Pick",
+      "backToBlog": "Back to Blog",
+      "notFound": "Oops, we can’t find that article 😅"
+    }
+  },
+  "posts": [
+    {
+      "slug": "tips-warna-guppy",
+      "imageKey": "guppy3",
+      "id": {
+        "title": "5 Cara Biar Warna Guppy Makin Ngejreng ✨",
+        "excerpt": "Warna guppy bisa makin keluar kalau pakan, air, dan lampunya pas. Ini resep yang kami pakai di farm.",
+        "date": "14 Februari 2026",
+        "author": "Tim Guppiness",
+        "body": [
+          "Pakai pakan berkualitas dengan spirulina, astaxanthin, dan protein seimbang biar warna makin tajam.",
+          "Jaga kualitas air tetap stabil: suhu 25-27C, pH netral, dan rutin ganti air.",
+          "Kasih pencahayaan 8-10 jam per hari supaya warna guppy keluar maksimal."
+        ]
+      },
+      "en": {
+        "title": "5 Easy Ways to Boost Your Guppy’s Color ✨",
+        "excerpt": "The right combo of food, water, and lighting makes your guppies shine. Here’s what we use at the farm.",
+        "date": "February 14, 2026",
+        "author": "Guppiness Team",
+        "body": [
+          "Use high-quality feed with spirulina, astaxanthin, and balanced protein for richer colors.",
+          "Keep water stable: 25-27C, neutral pH, and regular water changes.",
+          "Provide 8-10 hours of lighting daily to help colors pop beautifully."
+        ]
+      }
+    },
+    {
+      "slug": "aklimatisasi-setelah-pengiriman",
+      "imageKey": "guppy5",
+      "id": {
+        "title": "Cara Santai Aklimatisasi Guppy Setelah Sampai 🐟",
+        "excerpt": "Cuma 20-30 menit langkah simpel biar guppy nggak stres setelah perjalanan.",
+        "date": "7 Februari 2026",
+        "author": "Tim Guppiness",
+        "body": [
+          "Apungkan kantong ikan 15-20 menit supaya suhu air sama dengan tank tujuan.",
+          "Tambahkan air tank sedikit demi sedikit ke kantong selama sekitar 10 menit.",
+          "Pindahkan guppy pakai jaring halus, jangan tuang air kiriman ke dalam tank."
+        ]
+      },
+      "en": {
+        "title": "Easy Guppy Acclimation After Shipping 🐟",
+        "excerpt": "Simple 20-30 minute steps to keep your guppies calm and happy after arrival.",
+        "date": "February 7, 2026",
+        "author": "Guppiness Team",
+        "body": [
+          "Float the bag for 15-20 minutes to match the tank temperature.",
+          "Slowly add small amounts of tank water into the bag for about 10 minutes.",
+          "Move the fish with a soft net and avoid pouring shipping water into your tank."
+        ]
+      }
+    },
+    {
+      "slug": "blue-moscow-vs-cobra",
+      "imageKey": "guppy6",
+      "id": {
+        "title": "Blue Moscow vs Cobra: Pilih yang Mana? 🤔",
+        "excerpt": "Bingung pilih strain? Ini perbandingan santai soal warna, ekor, dan cocoknya buat apa.",
+        "date": "1 Februari 2026",
+        "author": "Tim Guppiness",
+        "body": [
+          "Blue Moscow punya warna solid metalik yang elegan, sementara Cobra punya pola lebih rame dan unik.",
+          "Kalau mau tank tampil clean dan classy, Blue Moscow biasanya jadi favorit.",
+          "Kalau suka eksplor pola dan proyek breeding, Cobra lebih fleksibel dan seru."
+        ]
+      },
+      "en": {
+        "title": "Blue Moscow vs Cobra: Which One Fits You? 🤔",
+        "excerpt": "Not sure which strain to pick? Here’s a simple breakdown of color style, tail look, and breeding goals.",
+        "date": "February 1, 2026",
+        "author": "Guppiness Team",
+        "body": [
+          "Blue Moscow offers strong metallic solid tones, while Cobra features more complex patterns.",
+          "For a clean and elegant display tank, Blue Moscow is a favorite choice.",
+          "For pattern-focused breeding projects, Cobra gives more creative flexibility."
+        ]
+      }
+    }
+  ]
+}

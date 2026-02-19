@@ -1,0 +1,84 @@
+{
+  "id": {
+    "navFeatures": "Keunggulan",
+    "navProcess": "Cara Order",
+    "navContact": "Ngobrol Yuk",
+    "navBlog": "Cerita Kita",
+    "reserveNow": "Booking Sekarang",
+    "badge": "Budidaya Ikan Hias yang Lebih Ramah & Berkelanjutan",
+    "heroTitleTop": "Lebih Banyak Senyum 😄",
+    "heroTitleBottom": "Lebih Banyak Guppiness 🐟✨",
+    "heroDescription": "Di Guppiness Farm, kami menghadirkan guppy kualitas top untuk hobiis dan toko ikan. Semua ikan dirawat dengan penuh perhatian dari kecil sampai siap kirim, supaya akuarium kamu makin hidup dan penuh warna.",
+    "viewStock": "Cek Stok Mingguan",
+    "farmTour": "Main ke Farm",
+    "newBatch": "Batch Fresh!",
+    "featuredStrain": "Strain Andalan",
+    "featuredName": "Blue Moscow Guppy",
+    "featuredDescription": "Biru metalik yang pekat, ekor delta lebar yang elegan, plus daya tahan yang kuat. Cocok banget buat breeder serius atau akuarium display yang mau tampil beda.",
+    "features": [
+      {
+        "title": "Selective Breeding Premium",
+        "description": "Kami pilih guppy dengan warna tajam, sirip sehat, dan garis keturunan stabil. Jadi kamu dapat kualitas terbaik, bukan yang asal jadi."
+      },
+      {
+        "title": "Air Bersih & Stabil",
+        "description": "Filtrasi tiga tahap dan pengecekan rutin setiap hari bikin semua tank tetap sehat dan minim stres."
+      },
+      {
+        "title": "Kirim ke Seluruh Indonesia",
+        "description": "Packing aman dengan oksigen dan insulated box, plus dukungan live-arrival biar kamu makin tenang saat order."
+      }
+    ],
+    "statsLabels": ["Guppy Dibudidayakan", "Tingkat Tiba Hidup", "Siklus Packing", "Varian Warna Keren"],
+    "processTitle": "Gampang Banget Cara Ordernya",
+    "steps": [
+      "Pilih strain favorit dan jumlah ikan dari update stok mingguan kami.",
+      "Kami kondisikan ikan 48 jam supaya fit, lalu siapkan packing insulated yang aman.",
+      "Guppy kamu dikirim overnight lengkap dengan panduan aklimatisasi biar langsung nyaman di tank baru."
+    ],
+    "contactTitle": "Yuk Hubungi Guppiness Farm",
+    "contactDescription": "Mau order atau pengen main ke farm? Kirim aja strain dan jumlah yang kamu mau. Kami balas dengan stok terbaru dan jadwal kirimnya.",
+    "workingHours": "Senin-Sabtu, 08.00 - 17.00 WIB"
+  },
+  "en": {
+    "navFeatures": "Why Choose Us",
+    "navProcess": "How to Order",
+    "navContact": "Let’s Talk",
+    "navBlog": "Our Stories",
+    "reserveNow": "Book Now",
+    "badge": "Sustainably Raised Ornamental Fish",
+    "heroTitleTop": "More Smiles 😄",
+    "heroTitleBottom": "More Guppiness 🐟✨",
+    "heroDescription": "At Guppiness Farm, we provide top-quality guppies for hobbyists and fish stores. Every fish is carefully raised and prepared, so your aquarium feels more alive, colorful, and joyful.",
+    "viewStock": "Check Weekly Stock",
+    "farmTour": "Visit the Farm",
+    "newBatch": "Fresh Batch!",
+    "featuredStrain": "Fan Favorite",
+    "featuredName": "Blue Moscow Guppy",
+    "featuredDescription": "Deep metallic blue body, wide elegant delta tail, and strong resilience. Perfect for serious breeders or eye-catching display tanks.",
+    "features": [
+      {
+        "title": "Premium Selective Breeding",
+        "description": "We carefully select guppies with vibrant colors, healthy fins, and stable bloodlines — quality always comes first."
+      },
+      {
+        "title": "Clean & Stable Water System",
+        "description": "Triple-stage filtration and daily checks keep every tank healthy and stress-free."
+      },
+      {
+        "title": "Nationwide Shipping",
+        "description": "Secure oxygen-packed insulated shipping with live-arrival support for peace of mind."
+      }
+    ],
+    "statsLabels": ["Guppies Raised", "Live Arrival Rate", "Packing Cycle", "Color Variants"],
+    "processTitle": "Ordering is Super Easy",
+    "steps": [
+      "Pick your favorite strain and quantity from our weekly stock updates.",
+      "We condition the fish for 48 hours and prepare secure insulated packaging.",
+      "Your guppies ship overnight with a simple acclimation guide included."
+    ],
+    "contactTitle": "Get in Touch with Guppiness Farm",
+    "contactDescription": "Ready to order or plan a farm visit? Send us your preferred strain and quantity, and we’ll reply with the latest stock and shipping schedule.",
+    "workingHours": "Mon-Sat, 08:00 - 17:00"
+  }
+}

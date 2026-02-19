@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  font-family: 'Nunito', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Fredoka', sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.hero-glow {
+  background:
+    radial-gradient(circle at 18% 20%, rgb(34 211 238 / 0.28), transparent 35%),
+    radial-gradient(circle at 82% 14%, rgb(251 191 36 / 0.24), transparent 30%),
+    radial-gradient(circle at 50% 100%, rgb(217 70 239 / 0.2), transparent 40%);
+}
+
+.lazy-section {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 700px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  animation: rise-in 700ms ease forwards;
+}
+
+.reveal-delay-1 {
+  animation-delay: 140ms;
+}
+
+.reveal-delay-2 {
+  animation-delay: 260ms;
+}
+
+.reveal-delay-3 {
+  animation-delay: 380ms;
+}
+
+@keyframes rise-in {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
